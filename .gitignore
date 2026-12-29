@@ -1,0 +1,19 @@
+# Données brutes et fichiers volumineux
+data/*
+!data/README.md
+*.tsv
+*.tsv.gz
+*.csv.gz
+image_features.csv
+*.zip
+
+# Rapports locaux / fichiers personnels
+*.pdf
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
